@@ -2,13 +2,12 @@ import { initializeApp } from "firebase/app";
 import { getFirestore } from "firebase/firestore";
 
 const firebaseConfig = {
-  apiKey: "AIzaSyDtWjr7LM08PJgsvDIdix52JgqG22nKIIw",
-  authDomain: "newsweb-c48d7.firebaseapp.com",
-  projectId: "newsweb-c48d7",
-  storageBucket: "newsweb-c48d7.appspot.com",
-  messagingSenderId: "192962879627",
-  appId: "1:192962879627:web:3be1eca3d7c106d022b48e",
-  measurementId: "G-ZQC48QFCBH"
+  apiKey: import.meta.env.VITE_FIREBASE_API_KEY || "YOUR_FIREBASE_API_KEY",
+  authDomain: import.meta.env.VITE_FIREBASE_AUTH_DOMAIN || "your-project-id.firebaseapp.com",
+  projectId: import.meta.env.VITE_FIREBASE_PROJECT_ID || "your-project-id",
+  storageBucket: import.meta.env.VITE_FIREBASE_STORAGE_BUCKET || "your-project-id.appspot.com",
+  messagingSenderId: import.meta.env.VITE_FIREBASE_MESSAGING_SENDER_ID || "YOUR_MESSAGING_SENDER_ID",
+  appId: import.meta.env.VITE_FIREBASE_APP_ID || "YOUR_FIREBASE_APP_ID",
 };
 
 const app = initializeApp(firebaseConfig);
